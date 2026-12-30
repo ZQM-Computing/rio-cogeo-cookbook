@@ -33,8 +33,8 @@ See [docs/installation.md](docs/installation.md) for software setup, platform pr
 
 ## Prerequisites
 
-- rio-cogeo in the fleet Python environment
-- Python 3.11+
+- rio-cogeo 7.0.4 (historical fleet target)
+- Python 3.12+ recommended for the current Rasterio 1.5+ stack
 - A GeoTIFF to convert
 
 ## Patterns

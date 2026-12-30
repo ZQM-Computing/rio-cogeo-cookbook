@@ -27,6 +27,10 @@ A **rio-cogeo cookbook** — COG creation and validation from Python. Patterns a
 
 Python developers who produce Cloud Optimized GeoTIFFs programmatically.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - rio-cogeo in the fleet Python environment
